@@ -10,7 +10,7 @@
 
 에러 응답은 `ErrorResponse`(`timestamp`, `status`, `error`, `message`, `path`, `fieldErrors[]`) 포맷을 사용하며, 검증 실패 시 HTTP `400`, 기타 예외는 HTTP `500`이 반환됩니다.
 
-> `username`(선택)과 `message`(필수)는 저장 전에 XSS 방지를 위한 HTML escape가 적용됩니다. 응답 문자열을 그대로 렌더링하면 될겁닏.
+> `username`(선택/ 없으면 익명처리하면 될거 같습니다)과 `message`(필수)는 저장 전에 XSS 방지를 위한 HTML escape가 적용됩니다. 응답 문자열을 그대로 렌더링하면 될겁닏.
 
 ## POST /api/feedbacks
 새 피드백 등록.
